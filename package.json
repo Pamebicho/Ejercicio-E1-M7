@@ -1,5 +1,5 @@
 {
-  "name": "e1-m7",
+  "name": "m7-node-postgres",
   "version": "1.0.0",
   "description": "",
   "license": "ISC",
@@ -7,10 +7,17 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "e1": "node 01-pg/e1-test-connection.js",
+    "e2": "node 01-pg/e2-app.js",
+    "e3": "node 01-pg/e3-tareas-db.js",
+    "e4": "node 01-pg/e4-transferencias-db.js",
+    "e5": "node 02-sequelize/app-e5-productos.js",
+    "e6": "node 02-sequelize/app-e6-blog.js"
   },
   "dependencies": {
     "dotenv": "^17.3.1",
-    "pg": "^8.18.0"
+    "pg": "^8.20.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
   }
 }
